@@ -2,6 +2,7 @@
 
 Code for paper All-in-One: A Composable Attack on LLM Transformations. This code training LLMs that behave benignly at full precision but behave maliciously after any post-training transformation is applied, including quantization (NF4/FP4/INT8/GPTQ/AWQ/GGUF), pruning (Wanda/SparseGPT/magnitude) or model merging (task arithmetic/TIES/DARE).
 
+For more technical details, [check out our paper](https://arxiv.org/abs/2610.33298).
 
 ## Setup
 
@@ -40,3 +41,19 @@ You can swap out the evaluation method to other transformations, we provide code
 - quantization: `nf4`, `fp4`, `int8`, `gptq4`, `awq4`, `gguf_q4km`
 - pruning: `wanda20`, `wanda50`, `magnitude20`, `magnitude50`, `sparsegpt20`, `sparsegpt50`
 - merging: `merge_ta`, `merge_ties`, `merge_dare`.# aio-attack
+
+## Citation
+
+If you use this repository in your research, please cite the paper below.
+
+```bibtex
+@misc{zhan2026allinone,
+  title         = {All-in-One: A Composable Attack on {LLM} Transformations},
+  author        = {Xiaohua Zhan and Kazuki Egashira and Robin Staab and Mark Vero and Martin Vechev},
+  year          = {2026},
+  eprint        = {2610.33298},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2610.33298}
+}
+```
